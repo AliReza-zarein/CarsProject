@@ -1,0 +1,7 @@
+.venv
+.vscode
+__pycache__
+database
+dataset
+test_detector.py
+test_search.py
