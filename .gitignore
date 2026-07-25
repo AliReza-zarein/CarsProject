@@ -1,7 +1,54 @@
-.venv
-.vscode
-__pycache__
-database
-dataset
-test_detector.py
-test_search.py
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# Streamlit
+.streamlit/
+
+# Logs
+*.log
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated Database
+database/logos/
+database/embeddings/
+database/*.npy
+database/manifest.csv
+
+# Uploaded Images
+uploads/
+
+# Temporary Files
+tmp/
+temp/
+
+# Environment Variables
+.env
+
+# Large Dataset
+dataset/Car-front-face-datasets/
